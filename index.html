@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uz" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirziyo OS — Mirziyo Kamolov | Frontend &amp; Bot Developer</title>
+    <meta
+      name="description"
+      content="Mirziyo OS is an interactive browser-based portfolio by Frontend & Telegram Bot Developer Mirziyo Kamolov featuring a 3D room, desktop OS, live projects, bots, and terminal."
+    />
+    <meta name="keywords" content="Mirziyo OS, Mirziyo Kamolov, Frontend Developer, Telegram Bot Developer, React, TypeScript, Three.js, Portfolio" />
+    <meta name="author" content="Mirziyo Kamolov" />
+    <meta name="theme-color" content="#080B14" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mirziyo OS" />
+    <meta property="og:title" content="Mirziyo OS — Mirziyo Kamolov | Frontend &amp; Bot Developer" />
+    <meta
+      property="og:description"
+      content="Explore Mirziyo OS: a neon 3D developer room and interactive browser desktop portfolio by Mirziyo Kamolov."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mirziyo OS — Mirziyo Kamolov | Frontend &amp; Bot Developer" />
+    <meta
+      name="twitter:description"
+      content="Interactive browser OS portfolio by Frontend & Telegram Bot Developer Mirziyo Kamolov."
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Mirziyo OS",
+        "applicationCategory": "PortfolioApplication",
+        "operatingSystem": "All",
+        "description": "Interactive browser-based operating system portfolio created by Frontend & Bot Developer Mirziyo Kamolov.",
+        "author": {
+          "@type": "Person",
+          "name": "Mirziyo Kamolov",
+          "jobTitle": "Frontend Developer & Telegram Bot Creator"
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mirziyo_os_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+          var lang = localStorage.getItem('mirziyo_os_lang');
+          if (lang === 'uz' || lang === 'en' || lang === 'ru') {
+            document.documentElement.lang = lang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
